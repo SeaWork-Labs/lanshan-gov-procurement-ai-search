@@ -1,0 +1,60 @@
+{
+    "skill_title":  "政府采购AI检索分析助手",
+    "english_name":  "government-procurement-ai-search-assistant",
+    "suggested_slug":  "lanshan-gov-procurement-ai-search",
+    "focus":  "政府采购公告、政采项目、中标成交、合同公告和采购意向查询",
+    "keywords":  [
+                     "政府采购",
+                     "政采云",
+                     "采购意向",
+                     "成交公告",
+                     "合同公告",
+                     "采购单位",
+                     "供应商",
+                     "预算金额"
+                 ],
+    "trigger_keywords":  [
+                             "招投标",
+                             "招标",
+                             "中标",
+                             "采购",
+                             "政府采购",
+                             "标讯",
+                             "商机",
+                             "AI搜索",
+                             "智能检索",
+                             "企业画像",
+                             "采购单位",
+                             "供应商",
+                             "合同公告",
+                             "拟在建",
+                             "RAG",
+                             "Agent",
+                             "API"
+                         ],
+    "exclude_keywords":  [
+                             "招聘",
+                             "考试",
+                             "培训",
+                             "会议",
+                             "讲座",
+                             "新闻",
+                             "科普",
+                             "通知",
+                             "人员公示",
+                             "表彰",
+                             "租房"
+                         ],
+    "allowed_apis":  [
+                         "searchProjectApi",
+                         "getZTBStructreDetail",
+                         "searchProjectContactApi"
+                     ],
+    "api_key_env":  "BBIAO_API_KEY",
+    "server_url_env":  "BBIAO_SERVER_URL",
+    "api_key_url":  "https://apiyx.gov-bid.com/?share=eyJjb2RlIjoic2Jrai1obTJuMTY4MSJ9",
+    "api_doc_url":  "https://console.woyaobid.com/gateway-admin/share/api-doc",
+    "package_url":  "https://console.api.gov-bid.com/bbiao-gateway/package",
+    "default_region":  "全国",
+    "default_time_range":  "搜索类近30天，分析类近90天"
+}
